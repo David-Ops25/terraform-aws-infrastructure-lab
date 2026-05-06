@@ -1,5 +1,9 @@
 # Terraform AWS Infrastructure Lab
 
+[![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/David-Ops25/terraform-aws-infrastructure-lab/releases)
+![Terraform](https://img.shields.io/badge/terraform-aws-7b42bc)
+![IaC](https://img.shields.io/badge/iac-modular-success)
+
 Portfolio-grade Terraform repository showcasing modular AWS infrastructure, EKS provisioning, CI/CD integration patterns, and remote state practices.
 
 ## Scope
